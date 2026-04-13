@@ -1,0 +1,33 @@
+{
+    "name": "vicistack/vicidial-free-audit-what-to-expect",
+    "description": "What Happens During a Free VICIdial Audit (And Why It Takes 24 Hours, Not 24 Days)",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "free",
+        "audit",
+        "what",
+        "expect"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-free-audit-what-to-expect/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialFreeAuditWhatToExpect\\": "src/"
+        }
+    }
+}
